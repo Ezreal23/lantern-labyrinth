@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Labyrinth — a maze that fills in as you walk</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0a12; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; object-fit: contain; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1200" height="750" aria-label="Lantern Labyrinth: carry a lantern through a seeded maze, find keys and gems, fill the map as you walk, and reach the exit against the clock"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/seeded-rng.js"></script>
+<script src="./src/maze-gen.js"></script>
+<script src="./src/maze-rules.js"></script>
+<script src="./src/draw-maze.js"></script>
+<script src="./src/boot-maze.js"></script>
+</body>
+</html>
